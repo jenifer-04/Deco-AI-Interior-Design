@@ -1,0 +1,6 @@
+AI Interior Design Generator Results
+========================================
+Room Type: bedroom
+Style: vintage
+Image: vintage_bedroom_1775798249.png
+Status: Success ✅

@@ -1,0 +1,21 @@
+cat > dataset_sample.csv << 'EOF'
+room_type,style,output_file
+bedroom,modern,modern_bedroom.png
+bedroom,vintage,vintage_bedroom.png
+bedroom,minimalist,minimalist_bedroom.png
+bedroom,luxury,luxury_bedroom.png
+living room,modern,modern_living_room.png
+living room,vintage,vintage_living_room.png
+living room,minimalist,minimalist_living_room.png
+living room,luxury,luxury_living_room.png
+kitchen,modern,modern_kitchen.png
+kitchen,vintage,vintage_kitchen.png
+kitchen,minimalist,minimalist_kitchen.png
+kitchen,luxury,luxury_kitchen.png
+hall,modern,modern_hall.png
+hall,vintage,vintage_hall.png
+hall,minimalist,minimalist_hall.png
+hall,luxury,luxury_hall.png
+EOF
+
+echo "✅ dataset_sample.csv created"

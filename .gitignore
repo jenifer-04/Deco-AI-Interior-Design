@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+interior_env/
+static/generated_*.png
+.DS_Store
+.vscode/
+*.log
